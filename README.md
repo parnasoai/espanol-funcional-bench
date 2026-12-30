@@ -1,4 +1,4 @@
-# espanol-funcional-bench (v2.0)
+# espanol-funcional-bench (v2.0.1)
 
 Batería pública reproducible de evaluación del español funcional, pragmática oral/coloquial, eliminación de calcos del inglés y retención de restricciones formales negativas (`60` casos con evaluación determinista en librería estándar de Python, `0` dependencias externas).
 
